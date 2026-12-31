@@ -1,0 +1,16 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Permissions-Policy: camera=(), microphone=(self), geolocation=(self), payment=(), usb=()
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-jEe6T3ItJvhVcUVn3SHCz+mITD8zwJaTZW4ggwDvzBk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.gov.bd; font-src 'self'; connect-src 'self' https://api.open-meteo.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'
+/live.js
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/img/*
+  Cache-Control: public, max-age=604800
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><title>Desh Dial</title>
+<meta name="claude:search" content="An animated map directory of public office phone numbers in Bangladesh, under a skyline of national landmarks. Search a district, upazila, union, thana or city corporation, watch its local icon rise through the map, ask by voice, then call, WhatsApp or email the office or share it as a picture card. It also lists government hospitals and disaster control rooms. A day look in river-morning colours and a neon night map, in Bangla and English. Also a phonebook, emergency contacts, help finder and journalist directory.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="বাংলাদেশের ৬৪ জেলার ডিসি, এসপি, ইউএনও, থানা, ফায়ার সার্ভিস ও স্বাস্থ্য কর্মকর্তার নম্বর, মানচিত্রে। Public office phone numbers for all of Bangladesh, on a map.">
+<meta name="author" content="hiimmuu">
+<meta name="theme-color" content="#075e45">
+<meta property="og:title" content="দেশ ডায়াল · Desh Dial"><meta property="og:description" content="সারা দেশের সরকারি নম্বর, মানচিত্রে"><meta property="og:type" content="website"><meta property="og:image" content="og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/anek-bangla-bengali-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/noto-sans-bengali-bengali-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>{const r=document.documentElement,m=()=>{let s=null;try{s=JSON.parse(localStorage.getItem('nn-theme'))}catch{}const h=r.dataset.theme;r.dataset.mode=s||(h=='dark'||!h&&matchMedia('(prefers-color-scheme:dark)').matches?'night':'day')};m();window.themeSync=m}</script>
+</head><body>
+<a class="skip" href="#panel">Skip to the numbers</a>
+<header id="ban"><i class="sun"></i><i class="cl"></i><i class="cl"></i><svg id="sky" viewBox="0 0 2400 262" preserveAspectRatio="xMidYMax slice"></svg><i class="raft"></i><i class="raft"></i>
+<div class="ttl"><h1><a href="#" id="home">দেশ ডায়াল</a></h1><p data-t="tag">সারা দেশের সরকারি নম্বর, মানচিত্রে</p></div>
+<div class="sw"><button id="szn"></button><button id="mode"></button><button id="lang"></button></div><span id="cap" hidden></span></header>
+<div id="bar" role="search"><div class="find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15.500 15.500L21 21"/></svg><input id="q" type="search" maxlength="80" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits"><ul id="hits" hidden></ul></div><nav id="modes"></nav></div>
+<main><section id="mapbox"><div id="fx"></div><svg id="map" role="img" aria-label="Map of Bangladesh"></svg><i class="beam night-only"></i><button id="back" hidden></button><button id="dock" hidden data-act="replay"></button><div id="umode" hidden></div>
+<div class="ctl"><button id="loc"></button><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button></div></section>
+<section id="panel" tabindex="-1"><noscript><div class="top"><h2>জরুরি হলে ৯৯৯</h2><p>এই সাইট চালাতে JavaScript চালু করুন। This site needs JavaScript. In an emergency call <a href="tel:999">999</a>, fire <a href="tel:102">102</a>.</p></div></noscript></section></main>
+<footer id="foot"></footer>
+<dialog id="dlg" aria-labelledby="dn"></dialog><p id="say" class="sr" role="status"></p><div id="toast" role="status" hidden></div>
+<script src="icons.js"></script><script src="landmarks.js"></script><script src="content.js"></script><script src="hospitals.js"></script><script src="basemap.js"></script><script src="districts.js"></script><script src="upazilas.js"></script><script src="live.js"></script><script src="app.js"></script>
+</body></html>
